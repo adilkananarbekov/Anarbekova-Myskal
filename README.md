@@ -1,5 +1,5 @@
 # homework_solutions
-Mr Osman the homeworks and MIDTERM work is in 
+MR OSMAN MY HOMEWORKS and MIDTERM TASK ARE IN
 lib/
 ├── homework/
 │   ├── hw1/
