@@ -1,16 +1,14 @@
 # homework_solutions
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Mr Osman the homeworks and MIDTERM work is in 
+lib/
+├── homework/
+│   ├── hw1/
+│   │   └── [homework 1 files]
+│   ├── hw2/
+│   │   └── [homework 2 files]
+│   ├── hw3/
+│   │   └── [homework 3 files]
+│   └── ...
+├── calculator_app/
+│   ├── [midterm project files]
+└── ...
