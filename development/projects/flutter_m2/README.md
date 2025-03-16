@@ -1,4 +1,8 @@
+<<<<<<< HEAD
+# flutter_application_1
+=======
 # flutter_m
+>>>>>>> f85c3be (all hw)
 
 A new Flutter project.
 

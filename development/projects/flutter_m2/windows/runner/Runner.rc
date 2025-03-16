@@ -89,6 +89,15 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
+<<<<<<< HEAD
+            VALUE "CompanyName", "com.example" "\0"
+            VALUE "FileDescription", "flutter_application_1" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "flutter_application_1" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "flutter_application_1.exe" "\0"
+            VALUE "ProductName", "flutter_application_1" "\0"
+=======
             VALUE "CompanyName", "com.fluttermapp" "\0"
             VALUE "FileDescription", "flutter_m" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
@@ -96,6 +105,7 @@ BEGIN
             VALUE "LegalCopyright", "Copyright (C) 2025 com.fluttermapp. All rights reserved." "\0"
             VALUE "OriginalFilename", "flutter_m.exe" "\0"
             VALUE "ProductName", "flutter_m" "\0"
+>>>>>>> f85c3be (all hw)
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
